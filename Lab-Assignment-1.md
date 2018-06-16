@@ -13,3 +13,26 @@ The course 'COMM 100' is being displayed and if we click the 'COMM 100' the page
 If we Click the Home Button the Page redirects to Home Page
  # Course registration
 Created a course registration for each course (CS, CHEM, and COMM).If we click on the course image or the course name, it will redirect user to MOOC courses. When user clicks 'Register' button, if the number of available seats is non-zero, it will update the values for the available seats (-1) and total number of students (+1) and notify user. If the number of available seats is zero, user fails to register for a course.
+<br>
+Registration for CS
+![](https://github.com/ArchanaBasani/CS5590_WEB_CLOUD/blob/master/Assignment1/Documentation/CS_1.PNG?raw=true)
+Registration for CS Success Page
+![](https://github.com/ArchanaBasani/CS5590_WEB_CLOUD/blob/master/Assignment1/Documentation/CS_Register.PNG?raw=true)
+Registation for Chemistry
+![](https://github.com/ArchanaBasani/CS5590_WEB_CLOUD/blob/master/Assignment1/Documentation/Chemistry_1.PNG?raw=true)
+Registration for Chemistry Success Page
+![](https://github.com/ArchanaBasani/CS5590_WEB_CLOUD/blob/master/Assignment1/Documentation/Chemistry_Register.PNG?raw=true)
+Registration for COmm
+![](https://github.com/ArchanaBasani/CS5590_WEB_CLOUD/blob/master/Assignment1/Documentation/COMM1.PNG?raw=true)
+Registration for Comm Success
+![](https://github.com/ArchanaBasani/CS5590_WEB_CLOUD/blob/master/Assignment1/Documentation/Com_Register.PNG?raw=true)
+Bachelor Spring Communication Search result
+![](https://github.com/ArchanaBasani/CS5590_WEB_CLOUD/blob/master/Assignment1/Documentation/Bachelor_Spring_Comm.PNG?raw=true)
+Master Spring Communication Search result
+![](https://github.com/ArchanaBasani/CS5590_WEB_CLOUD/blob/master/Assignment1/Documentation/Master_Spring_comm.PNG?raw=true)
+Registration Fail: Registration fails for classes which are full
+![](https://github.com/ArchanaBasani/CS5590_WEB_CLOUD/blob/master/Assignment1/Documentation/RegistrationFail.PNG?raw=true)
+Registration Page Responsive: This is the responsive view of the registration page with fail alert
+![](https://github.com/ArchanaBasani/CS5590_WEB_CLOUD/blob/master/Assignment1/Documentation/registration%20page%20responsive.PNG?raw=true)
+Web Url: This is the new page after user clicks on the course name or course image
+![](https://github.com/ArchanaBasani/CS5590_WEB_CLOUD/blob/master/Assignment1/Documentation/Web%20url.PNG?raw=true)
