@@ -16,6 +16,7 @@ Youtube Api Key
 1. Define an empty board (3*3) [It can be any m*m, but minimum 3*3]<br>
 2. Create 2 players [It can be any no of players but minimum 2]<br>
 3. Create recursive method to fill the blocks until any of the players wins the game <br>
+## Tic-Tac-Toe 
 Home page for tic tac toe.Click on the game,Players will switch turn between users and marks the cell on the game. Click on the "New Game" will clear the game and restart the game.
 ![](https://github.com/ArchanaBasani/CS5590_WEB_CLOUD/blob/master/Lab%20Assignments/Assignment%202/Documentation/Tic%20Tac%20Toe/home.PNG?raw=true)
 Player O's turn after player X ,where O won the game
@@ -29,6 +30,7 @@ Code game logic
 
 ## Part3: Friends Family
 1.Get the twitter friends list using twitter API (https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/overview) and visualize them through D3.JS <br>
+## Twitter Friends list 
 I created my own REST endpoint via Node.js (express framework) and twitter library (an asynchronous client library for Twitter REST API). After user entered a Twitter screen name, it will create an REST API endpoint which contains the data it gets from Twitter API. Home page is displayed below
 ![](https://github.com/ArchanaBasani/CS5590_WEB_CLOUD/blob/master/Lab%20Assignments/Assignment%202/Documentation/Twitter%20Friends/home.PNG?raw=true)
 Output search keyword
