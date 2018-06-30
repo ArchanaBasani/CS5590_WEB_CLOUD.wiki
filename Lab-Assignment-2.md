@@ -5,8 +5,10 @@ Home page of Youtube search. If user clicks "Search" with keyword, it will show 
 ![](https://github.com/ArchanaBasani/CS5590_WEB_CLOUD/blob/master/Lab%20Assignments/Assignment%202/Documentation/Youtube%20Search/home.PNG?raw=true)
 I used http services in AngularJS to perform YouTube API call then use loop the result around with data-np-repeat. Each iteration of the loop will insert a iframe tag:
 ![](https://github.com/ArchanaBasani/CS5590_WEB_CLOUD/blob/master/Lab%20Assignments/Assignment%202/Documentation/Youtube%20Search/youtube%20search%20keyword.PNG?raw=true)
-Youtube top 5 results
+<br>
+Youtube top 5 results<br>
 ![](https://github.com/ArchanaBasani/CS5590_WEB_CLOUD/blob/master/Lab%20Assignments/Assignment%202/Documentation/Youtube%20Search/top%205%20outputs.PNG?raw=true)
+<br>
 Youtube Api Key
 ![](https://github.com/ArchanaBasani/CS5590_WEB_CLOUD/blob/master/Lab%20Assignments/Assignment%202/Documentation/Youtube%20Search/youtube%20api%20key.PNG?raw=true)
 
