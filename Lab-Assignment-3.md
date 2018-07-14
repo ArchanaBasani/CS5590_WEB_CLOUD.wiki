@@ -1,8 +1,8 @@
 # Question <br>
 Create a mobile application with the following requirements. An application should have good UI/UX.<br>
 1. Use the features such as login, signup and social login that you built for the first lab. <br>
-2.Dedicate an activity to use phone’s hardware features like Sensors/Camera/Media/Maps etc. <br>
-3.Dedicate an activity to use any of the Machine Learning API’s in[Watson, Google ML, AWS] <br>
+2. Dedicate an activity to use phone’s hardware features like Sensors/Camera/Media/Maps etc. <br>
+3. Dedicate an activity to use any of the Machine Learning API’s in[Watson, Google ML, AWS] <br>
 4. Dedicate an activity to display the latest news on a given topic using Guardian API. <br>
 # Answer <br>
 ## Index page
