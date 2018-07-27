@@ -1,12 +1,12 @@
 # Question
 <br>
-**Create an android application having following features:**
-**<br>**
-**1.Storage:Use either firebase or open SQLite or file storage<br>**
-**2.Service:Use either Location or Sensors or Media etc...<br>**
-**3.API:Use any of the Machine Learning/ Social Media related API<br>**
-**4.Layout:Grid Layout<br>**
-**5.UI/UX DesignThe app should have a good UI/UX  <br>**
+Create an android application having following features:
+<br>
+1.Storage:Use either firebase or open SQLite or file storage<br>
+2.Service:Use either Location or Sensors or Media etc...<br>
+3.API:Use any of the Machine Learning/ Social Media related API<br>
+4.Layout:Grid Layout<br>
+5.UI/UX DesignThe app should have a good UI/UX  <br>
 # Answer
 **In order to store data into SQLLite, created a class "RecordData" to hold the data.**
 `public class RecordData {
@@ -97,13 +97,13 @@ canvas.drawRect(left, top, right, bottom, mBoxPaint);`
 **![](https://github.com/ArchanaBasani/CS5590_WEB_CLOUD/blob/master/Lab%20Assignments/Assignment%204/Documentation/intial%20screen%20of%20tts%20and%20sst.jpg?raw=true) <br>**
 **Screen of speech to text **
 **![](https://github.com/ArchanaBasani/CS5590_WEB_CLOUD/blob/master/Lab%20Assignments/Assignment%204/Documentation/speech%20to%20text.jpeg?raw=true) <br>
-**output of Speech to text**  <br>
+output of Speech to text <br>
 **![](https://github.com/ArchanaBasani/CS5590_WEB_CLOUD/blob/master/Lab%20Assignments/Assignment%204/Documentation/specch%20to%20text%20output%201.jpg?raw=true)<br>**
 **Empty Data** <br>
 **User will not be able to use TTS or save on the empty data. A toast message will pop up if user tries to do so.<br>**
 **![](https://github.com/ArchanaBasani/CS5590_WEB_CLOUD/blob/master/Lab%20Assignments/Assignment%204/Documentation/empty.jpeg?raw=true)<br>**
 
-** Text To speech **
+ Text To speech
 **User loads the data typing or STT, user will be able to hear the content of this text with TTS button or save this text to the SQLite with Save button.<br>**
 **![](https://github.com/ArchanaBasani/CS5590_WEB_CLOUD/blob/master/Lab%20Assignments/Assignment%204/Documentation/tts1.jpeg?raw=true) <br>**
 **User clicks on Save button to save the data, a confirmation message from Toast will pop up.**
