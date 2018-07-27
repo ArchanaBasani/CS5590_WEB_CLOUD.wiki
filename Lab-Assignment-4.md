@@ -8,7 +8,8 @@ Create an android application having following features:
 4.Layout:Grid Layout<br>
 5.UI/UX DesignThe app should have a good UI/UX  <br>
 # Answer
-**In order to store data into SQLLite, created a class "RecordData" to hold the data.**
+<br>
+In order to store data into SQLLite, created a class "RecordData" to hold the data.
 `public class RecordData {
    String text;
 
