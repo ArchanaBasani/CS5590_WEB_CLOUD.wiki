@@ -7,9 +7,10 @@ Create an android application having following features:
 3.API:Use any of the Machine Learning/ Social Media related API<br>
 4.Layout:Grid Layout<br>
 5.UI/UX DesignThe app should have a good UI/UX  <br>
-# Answer
+## Answer
 <br>
-In order to store data into SQLLite, created a class "RecordData" to hold the data.
+In order to store data into SQLLite, created a class "RecordData" to hold the data.<br>
+
 `public class RecordData {
    String text;
 
