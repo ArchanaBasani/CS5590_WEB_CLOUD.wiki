@@ -9,20 +9,20 @@
 **5.UI/UX DesignThe app should have a good UI/UX  <br>**
 # Answer
 In order to store data into SQLLite, created a class "RecordData" to hold the data.
-`public class RecordData {
-    String text;
+``public class RecordData {`
+    `String text;`
 
-    public RecordData(String text) {
-        this.text = text;
-    }
+    `public RecordData(String text) {`
+        `this.text = text;`
+    `}`
 
-    public String getText() {
-        return this.text;
-    }
+    `public String getText() {`
+        `return this.text;`
+    `}`
 
-    public void setText(String text) {
-        this.text = text;
-    }
+    `public void setText(String text) {`
+        `this.text = text;`
+    `}`
 }`
 This class will hold data for text as string .
 
