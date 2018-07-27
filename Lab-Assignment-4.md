@@ -1,13 +1,13 @@
 # Question
 <br>
-****Create an android application having following features:****
-****<br>****
-****1.Storage:Use either firebase or open SQLite or file storage<br>****
-****2.Service:Use either Location or Sensors or Media etc...<br>****
-****3.API:Use any of the Machine Learning/ Social Media related API<br>****
-****4.Layout:Grid Layout<br>****
-****5.UI/UX DesignThe app should have a good UI/UX  <br>****
-**# Answer**
+**Create an android application having following features:**
+**<br>**
+**1.Storage:Use either firebase or open SQLite or file storage<br>**
+**2.Service:Use either Location or Sensors or Media etc...<br>**
+**3.API:Use any of the Machine Learning/ Social Media related API<br>**
+**4.Layout:Grid Layout<br>**
+**5.UI/UX DesignThe app should have a good UI/UX  <br>**
+# Answer
 **In order to store data into SQLLite, created a class "RecordData" to hold the data.**
 `public class RecordData {
    String text;
@@ -22,8 +22,7 @@
 
     public void setText(String text) {
        this.text = text;
-    }
-}`
+    }`
 **This class will hold data for text as string .**
 
 **In order to insert/delete/retrieve RecordData object into/from SQLite,created class "DBHelper" to perform database creation, table creation, data deletion, data selection, and data insertion.**
@@ -67,7 +66,7 @@
 ## FaceTracker - Machine learning API
 **This program use the camera sensor  and internal API to detect the location of eyes on a face.<br>**
 **This API detects both eyes open and smiling. Both of these two classifications rely on the landmark detection.<br>**
-**Here is the code for getting the location of eyes and calculate the happiness <br>
+**Here is the code for getting the location of eyes and calculate the happiness** <br>
 `float x = translateX(face.getPosition().x + face.getWidth() / 2);
 float y = translateY(face.getPosition().y + face.getHeight() / 2);
 canvas.drawCircle(x, y, FACE_POSITION_RADIUS, mFacePositionPaint);
@@ -75,7 +74,7 @@ canvas.drawText("id: " + mFaceId, x + ID_X_OFFSET, y + ID_Y_OFFSET, mIdPaint);
 canvas.drawText("happiness: " + String.format("%.2f", face.getIsSmilingProbability()), x - ID_X_OFFSET, y - ID_Y_OFFSET, mIdPaint);
 canvas.drawText("right eye: " + String.format("%.2f", face.getIsRightEyeOpenProbability()), x + ID_X_OFFSET * 2, y + ID_Y_OFFSET * 2, mIdPaint);
 canvas.drawText("left eye: " + String.format("%.2f", face.getIsLeftEyeOpenProbability()), x - ID_X_OFFSET*2, y - ID_Y_OFFSET*2, mIdPaint);`<br>
-Initial photo without a smile, so the value of happiness is very low (0.08)
+**Initial photo without a smile, so the value of happiness is very low (0.08)**
 <br>
 **![](https://github.com/ArchanaBasani/CS5590_WEB_CLOUD/blob/master/Lab%20Assignments/Assignment%204/Documentation/face%20tracker%20with%20less%20happiness.jpg?raw=true)**
 **<br>**
@@ -96,11 +95,11 @@ canvas.drawRect(left, top, right, bottom, mBoxPaint);`
 ## Speech To text and Text To Speech (Service)
 **User can use typing and speech-to-text (STT button) to provide input  and then use text-to-speech (TTS button) to hear the speech.<br>**
 **![](https://github.com/ArchanaBasani/CS5590_WEB_CLOUD/blob/master/Lab%20Assignments/Assignment%204/Documentation/intial%20screen%20of%20tts%20and%20sst.jpg?raw=true) <br>**
-****Screen of speech to text ****
-**![](https://github.com/ArchanaBasani/CS5590_WEB_CLOUD/blob/master/Lab%20Assignments/Assignment%204/Documentation/speech%20to%20text.jpeg?raw=true) <br>**
-**** output of Speech to text **<br>**
+**Screen of speech to text **
+**![](https://github.com/ArchanaBasani/CS5590_WEB_CLOUD/blob/master/Lab%20Assignments/Assignment%204/Documentation/speech%20to%20text.jpeg?raw=true) <br>
+**output of Speech to text**  <br>
 **![](https://github.com/ArchanaBasani/CS5590_WEB_CLOUD/blob/master/Lab%20Assignments/Assignment%204/Documentation/specch%20to%20text%20output%201.jpg?raw=true)<br>**
-****Empty Data **<br>**
+**Empty Data** <br>
 **User will not be able to use TTS or save on the empty data. A toast message will pop up if user tries to do so.<br>**
 **![](https://github.com/ArchanaBasani/CS5590_WEB_CLOUD/blob/master/Lab%20Assignments/Assignment%204/Documentation/empty.jpeg?raw=true)<br>**
 
